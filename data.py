@@ -157,4 +157,8 @@ TOOLS: list[Tool] = [
     Tool("LLMWhisperer", "Unstract", Category.managed_api, "proprietary",
          note="Text extraction that preps documents for LLMs.",
          homepage="https://unstract.com/llmwhisperer", tags=("api", "llm-prep")),
+    Tool("Doc2X", "NoEdgeAI", Category.managed_api, "proprietary",
+         note="Hosted PDF and image OCR/parsing with formula, table, and layout JSON extraction plus Markdown, LaTeX, and Word export; usage-billed API.",
+         homepage="https://doc2x.noedgeai.com/",
+         tags=("api", "ocr", "pdf", "formulas", "tables", "latex")),
 ]
