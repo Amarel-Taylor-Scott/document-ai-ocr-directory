@@ -1,12 +1,12 @@
-"""Document AI & OCR Directory — curated registry.
+"""Document AI & OCR Directory: curated registry.
 
 A catalog of tools for turning documents into text and structure: OCR engines,
 document parsers (PDF -> markdown/JSON, including LLM-era parsers), layout/table
 extraction, and managed Document AI APIs. Entries are public projects/products
-catalogued with links — no third-party code is vendored here.
+catalogued with links: no third-party code is vendored here.
 
 Each entry records: name, organization, category, whether it is open-source,
-license, a short note, and a link. Specs reflect public info at time of writing —
+license, a short note, and a link. Specs reflect public info at time of writing -
 verify against the source. Curation is best-effort and community-correctable via
 PRs; if a license is uncertain, the entry is omitted.
 """
@@ -47,7 +47,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public document-AI / OCR tools (links only).
+# Registry: curated, public document-AI / OCR tools (links only).
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
     # --- OCR engines ---
@@ -109,6 +109,10 @@ TOOLS: list[Tool] = [
          open_source=True, repo="https://github.com/kermitt2/grobid",
          note="Extract structured TEI/XML from scholarly PDFs.",
          tags=("scholarly", "tei")),
+    Tool("org-brain-generator", "Teleion Labs", Category.doc_parser, "MIT",
+         open_source=True, repo="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+         note="Pure-stdlib v0.8.0 bi-temporal Markdown, CSV, and HTML table/entity extractor into an Analog 0-100 Org Brain (70% default usable confidence).",
+         tags=("markdown", "csv", "html", "tables", "entities", "bitemporal")),
 
     # --- Layout & table extraction ---
     Tool("Layout-Parser", "Layout Parser", Category.layout_table, "Apache-2.0",
@@ -127,6 +131,10 @@ TOOLS: list[Tool] = [
          open_source=True, repo="https://github.com/microsoft/table-transformer",
          note="Detection + structure recognition for tables (DETR-based).",
          tags=("tables", "detr")),
+    Tool("mdextract", "Amarel-Taylor-Scott", Category.layout_table, "MIT",
+         open_source=True, repo="https://github.com/Amarel-Taylor-Scott/mdextract",
+         note="Pure-stdlib structured Markdown extractor pulling GFM tables as dicts, code blocks by language, heading outlines, lists, links, and frontmatter.",
+         tags=("markdown", "tables", "codeblocks", "stdlib")),
 
     # --- Managed Document AI APIs ---
     Tool("AWS Textract", "AWS", Category.managed_api, "proprietary",

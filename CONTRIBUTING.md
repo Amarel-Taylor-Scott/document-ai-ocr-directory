@@ -1,12 +1,12 @@
 # Contributing
 
 This is a curated directory of public **Document AI & OCR tools**. Listings are
-pointers to upstream projects/products (name, org, attributes, links) — no
+pointers to upstream projects/products (name, org, attributes, links): no
 third-party code is vendored.
 
 ## Add or update an entry
 
-1. Edit [`data.py`](data.py) — add a `Tool(...)` with accurate org, category,
+1. Edit [`data.py`](data.py): add a `Tool(...)` with accurate org, category,
    open-source flag, the exact license, a note, and a repo or homepage.
    Cite a source; omit anything you can't verify.
 2. Run `python main.py generate` to refresh `README.md`.

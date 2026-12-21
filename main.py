@@ -1,4 +1,4 @@
-"""Document AI & OCR Directory — CLI.
+"""Document AI & OCR Directory: CLI.
 
 Search, filter, and export a curated registry of document-AI/OCR tools, and
 regenerate the README from it.
