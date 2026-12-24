@@ -1,0 +1,26 @@
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:allenai/olmocr", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:arcships/light-ocr", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:atlanhq/camelot", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:datalab-to/marker", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:docling-project/docling", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:facebookresearch/nougat", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:jaidedai/easyocr", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:kermitt2/grobid", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:layout-parser/layout-parser", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:microsoft/table-transformer", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:mindee/doctr", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:ocrmypdf/ocrmypdf", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:opendatalab/mineru", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:paddlepaddle/paddleocr", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:tesseract-ocr/tesseract", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "to": "github:unstructured-io/unstructured", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/data.py", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/main.py", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/report.py", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/document-ai-ocr-directory/tests", "to": "github:Amarel-Taylor-Scott/document-ai-ocr-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
